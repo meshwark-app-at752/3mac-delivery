@@ -372,8 +372,8 @@ create table if not exists order_events(id AUTOID, order_id integer, kind text, 
 create table if not exists cnotes(id AUTOID, uid integer, text text, ts bigint default 0, is_read integer default 0, kind text default 'msg');
 create table if not exists cpay(id AUTOID, uid integer, amount double precision default 0, img text default '', ts bigint default 0, state text default 'pending', done_at bigint default 0, note text default '');
 create table if not exists rpay(id AUTOID, rid integer, amount double precision default 0, ts bigint default 0, note text default '');
-create table if not exists cdebt(uid integer primary key, locked integer default 0, warned integer default 0, locked_at bigint default 0, lifted_at bigint default 0)
-create table if not exists money_audit(id AUTOID, ts bigint default 0, by_uid integer default 0, by_name text default '', action text default '', target text default '', tid integer default 0, field text default '', old_v text default '', new_v text default '', note text default '')
+create table if not exists cdebt(uid integer primary key, locked integer default 0, warned integer default 0, locked_at bigint default 0, lifted_at bigint default 0);
+create table if not exists money_audit(id AUTOID, ts bigint default 0, by_uid integer default 0, by_name text default '', action text default '', target text default '', tid integer default 0, field text default '', old_v text default '', new_v text default '', note text default '');
 """
 
 
