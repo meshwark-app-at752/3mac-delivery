@@ -1440,6 +1440,7 @@ render=function(){
   h+=SECDEF2.map(function(sc){return '<button class="sectcard" onclick="sw(\''+sc[3][0][0]+'\')"><span class=ic>'+sc[2]+'</span><b>'+sc[1]+'</b>'+secBadge(sc[0])+'</button>'}).join('');
   document.getElementById('app').innerHTML=h;
   homeNums();
+  if(!window.__mtBusy){window.__mtBusy=1;moneyTick().then(function(){window.__mtBusy=0;if(tab=='home')render()})}
   return;
  }
  _renderD93();
