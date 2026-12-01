@@ -951,4 +951,25 @@ COMMON = (
 )
 open(os.path.join(here, 'common.js'), 'wb').write(gzip.decompress(base64.b64decode(COMMON)))
 print('built common.js')
+SWJS = (
+    'H4sIAJHJDmsC/6VV3WrcRhS+91NMTfHMxNqRk1AIu4glhNBeBGKMQwKxEybS2V15pRl5NFrHlfeqoZS+RS+Kk9JSAv2hbyK/Tc+M'
+    'Vrtee31RCvZKc/TN+T/fCe+Rh7mcEj0aZakCMkvhrE9iGU+AFHIMJdklmSwtybRMICGJtJIwAzIhWmXnXJCXJrUIkwbIu0zHUwS9'
+    'OyexznOtxElJziagOvWC3Au3ZtKQ/Yg6sz1vojd7QIPHC4ksUnceeNhBxBSckRcHzxiqljZFlRMDIy5KkCae7Esj81KMwTJqKL+4'
+    'oHFVWp0DHoSBIpMxsPD1G9n79jgcB5TywVYJ2UjIJHk6A2WfpaUFBYbRVJVWZhkNRpWKnSEGvPbYcpoWL2VqUzVmfADiDN9fKJtm'
+    'zKepFLoAxfa5sBgpW16PeW3AVkaRfaPztASB6tlrGtLdg4CGywRRPGR6rEWhxt37Q384FrFWGDU7iKJoFdkQdXSHHgaRaINqhrMo'
+    'vu/uLz+hh+jcpi8yA2Pv+FQUS/lx//UxF7ksVkFVy6BGYOMJnm9EbXidjpgRmExblej3g709vrgSi6KyrAoMn3OBceH95T1ez1Ha'
+    '/t1ZI4nYmbSwXqQNFZnCecluujYtN1ZkWopRmlnUv0IugWwqUpXA++cjdr1hKcfI9nZ2pl9E0T623S2Y6+LroMcu5LVMrmwsfE4g'
+    'Awso9zm44fsKnKWYklLEmUxz1uWrwxGba1YE+SpSNz6LaK8VCcrAwAmv3YzZqAR7mOagsThrBk/88D01RmPuLUVTTvOguF3yOMNx'
+    '7HRYPkADKJ6vyvR+E+YExa7q85X/uTRTp9A5Nomc+W+QasCgOjFp3/hggtOPA/+q51P9xKUvwSa+T53SZdQHUBZaYdhGvNPJeVC3'
+    'LdnvejNoH4fw3i5l7hAs7PQnzrM7OtF3/3obOpdPI0DaOa2gtAMcg1ORg53oBBuAfv30kC4GYeCgVdQx26moTMYdvhLapONUIX5J'
+    'd62ku7lFPKyQdqJkDo4XQuy1cOYYr3bGXdDJy9TibPkJPd0wapuyROvt2XZ/e0HU23Ma1F0iavpEKwzc9g7PC6B9iiSRpa1/4Ump'
+    'FSZ/vRh9LMbcD/SiIvO7HAeX15JeXNz4Vp45alwLO3xz5K4chUwb59eFfxyF1sh4ytlRePElDwXuInvNEP/fWQHX/5iZqw/NJbn6'
+    '8eqH5tfmd9JcNr80fzaXVx9I89E9mp+vvkfRZ/crnOwz4i6bn4j/eAv9R/Px6rvmE8HXfxD6F2l+8/JPLf5v/P+4HSzL0bemAleT'
+    'RRN/tfcw+C/l8XXpOZzRGUKU7iHhG7hVJdeamORolcEVs/mCtawW+NsRCoaP+/sB8m102lYJRR2vYGcvfGw39KveoZ6C8nsa93OJ'
+    'TgLbCx7xgbvf5t3PzrX67VaLVb/Lurch3cEIhpTv0rdvq4juWpxTsl7l65vZu3r3do6Rl10noA83QZPU8nqL+KQosNGydzbuvJ2d'
+    'G2uvtua8bpceKg8MkrZWwJBH295DUpzPF14YR+OEdGsHLQ8dl6PV4NEe6urj29096+Au80PPn87tvv/p+lj4JmYt27Yr419mEoJz'
+    '+QkAAA=='
+)
+open(os.path.join(here, 'sw.js'), 'wb').write(gzip.decompress(base64.b64decode(SWJS)))
+print('built sw.js')
 print('money-model build OK')
